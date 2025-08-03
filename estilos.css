@@ -1,0 +1,12 @@
+.caption { font-family: 'Times New Roman', Times, serif; 
+    text-align: center;
+    color: white;
+    background-color: brown;
+    font-size: 15px;  
+}
+    
+table{ width: 60%;
+    text-align: center;
+    padding-top: 2px;
+    padding-left: 2px;}
+    
